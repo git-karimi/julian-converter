@@ -306,7 +306,7 @@ function parseRomanDate(input: string, yearInput: string): ParseResult {
   };
 }
 
-export default function Page(): JSX.Element {
+export default function Page() {
   const [latinDate, setLatinDate] = useState('Pridie Idus Martias');
   const [year, setYear] = useState('-44');
 
